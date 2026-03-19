@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+google-genai
+langchain-google-genai
+langchain-community
+faiss-cpu
+pydantic

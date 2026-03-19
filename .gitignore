@@ -1,0 +1,13 @@
+# API keys
+.env
+
+# Generated database and FAISS index
+akadverse_resources.db
+akadverse_faiss_index/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# claude instructions
+.claude/
