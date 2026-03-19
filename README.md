@@ -1,4 +1,4 @@
-# AkadVerse — External Resources Puller
+# AkadVerse External Resources Puller
 ### Tier 5 Learning AI Tool | Microservice Port: `8007`
 
 > An autonomous research agent that discovers, evaluates, and curates external
@@ -580,4 +580,4 @@ event bus (simulated locally with FastAPI webhooks during development).
 
 ---
 
-*AkadVerse AI Architecture — v1.0 | Built at Covenant University, Nigeria*
+*AkadVerse AI Architecture v1.0*
