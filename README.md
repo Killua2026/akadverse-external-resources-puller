@@ -1,5 +1,5 @@
 # AkadVerse — External Resources Puller
-### Tier 5 Learning AI Tool | Microservice Port: `8007`
+### Tier 5 Learning AI Tool | Microservice Port: `8011`
 
 > An autonomous research agent that discovers, evaluates, and curates external
 > academic study resources aligned to a student's specific course curriculum.
@@ -179,7 +179,7 @@ Full dependency list for reference:
 From inside your project folder (with the virtual environment activated):
 
 ```bash
-uvicorn resource_puller:app --host 127.0.0.1 --port 8007 --reload
+uvicorn resource_puller:app --host 127.0.0.1 --port 8011 --reload
 ```
 
 **Expected startup output:**
@@ -188,8 +188,8 @@ uvicorn resource_puller:app --host 127.0.0.1 --port 8007 --reload
 [Startup] Initializing AkadVerse Resources Puller...
 [DB] Database initialized successfully.
 [DB Migration] Schema is up to date. No changes needed.
-[Startup] Ready. Run with: uvicorn resource_puller:app --host 127.0.0.1 --port 8007 --reload
-INFO:     Uvicorn running on http://127.0.0.1:8007 (Press CTRL+C to quit)
+[Startup] Ready. Run with: uvicorn resource_puller:app --host 127.0.0.1 --port 8011 --reload
+INFO:     Uvicorn running on http://127.0.0.1:8011 (Press CTRL+C to quit)
 INFO:     Started reloader process
 ```
 
@@ -316,7 +316,7 @@ and support pagination.
 
 **Example request URL:**
 ```
-GET http://127.0.0.1:8007/search-resources?topic=Binary+Search&limit=5&offset=0
+GET http://127.0.0.1:8011/search-resources?topic=Binary+Search&limit=5&offset=0
 ```
 
 **Success response (200 OK):**
@@ -348,7 +348,7 @@ FastAPI automatically generates an interactive testing interface. Once the serve
 is running, open your browser and go to:
 
 ```
-http://127.0.0.1:8007/docs
+http://127.0.0.1:8011/docs
 ```
 
 You will see all three endpoints listed. To test any endpoint:
@@ -535,7 +535,7 @@ after a 1–2 minute wait. The jitter delay significantly reduces the frequency
 of this error but cannot eliminate it entirely for heavily loaded servers.
 
 **`Address already in use` on startup**
-Port 8007 is already occupied. Either stop the other process or run on a
+Port 8011 is already occupied. Either stop the other process or run on a
 different port:
 ```bash
 uvicorn resource_puller:app --host 127.0.0.1 --port 8008 --reload

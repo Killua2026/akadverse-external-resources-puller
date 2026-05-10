@@ -1,6 +1,6 @@
 """
 AkadVerse — External Resources Puller (Autonomous Research Agent)
-Tier 5 | Microservice Port: 8007
+Tier 5 | Microservice Port: 8011
 ========================================================================
 v2.0 — Original autonomous agent build:
   - CHANGE 1: Autonomous search layer via /discover-resources endpoint.
@@ -514,7 +514,7 @@ async def lifespan(_: FastAPI) -> AsyncIterator[None]:
         init_db()
         # FIX 3: Patch existing databases that predate the course_level column.
         migrate_db()
-        print("[Startup] Ready. Run with: uvicorn resource_puller:app --host 127.0.0.1 --port 8007 --reload")
+        print("[Startup] Ready. Run with: uvicorn resource_puller:app --host 127.0.0.1 --port 8011 --reload")
         yield
     except Exception as e:
         # Raise startup failures so service health checks fail fast and visibly.
@@ -1127,5 +1127,5 @@ async def search_resources(
 
 
 # =========================================================
-# Run: uvicorn resource_puller:app --host 127.0.0.1 --port 8007 --reload
+# Run: uvicorn resource_puller:app --host 127.0.0.1 --port 8011 --reload
 # =========================================================
