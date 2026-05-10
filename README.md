@@ -580,4 +580,4 @@ event bus (simulated locally with FastAPI webhooks during development).
 
 ---
 
-*AkadVerse AI Architecture — v1.0 | Built at Covenant University, Nigeria*
+*AkadVerse AI Architecture v1.0*
